@@ -20,7 +20,7 @@ class MovieRepositoryImpl @Inject constructor(
 ) : MovieRepository {
 
     override fun getPopularMovies(): Flow<List<Movie>> {
-        // Devuelve el Flow directamente desde la base de datos (fuente de la verdad).
+        // Devuelve el Flow directamente desde la base de datos
         return movieDao.getAllMovies().map { entities ->
             entities.map { it.toDomain() }
         }

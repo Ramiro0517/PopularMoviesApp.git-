@@ -47,7 +47,6 @@ fun MovieDetailScreen(
 @Composable
 fun MovieDetailContent(movie: Movie) {
     // Aquí va el Column con toda tu UI de detalle (AsyncImage, Text, etc.)
-    // que tenías antes.
     Column(
         modifier = Modifier
             .fillMaxSize()

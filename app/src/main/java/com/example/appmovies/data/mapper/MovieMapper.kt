@@ -6,7 +6,7 @@ import com.example.appmovies.data.database.entity.MovieEntity
 import com.example.appmovies.data.model_dto.MovieDto
 import com.example.appmovies.domain.model.Movie
 
-// Convierte DTO y Entidad al modelo de Dominio para mantener la independencia de capas.
+// aqui convierto DTO y Entidad al modelo de Dominio para mantener la independencia de capas.
 fun MovieDto.toDomain(): Movie {
     return Movie(id = this.id,
         title = this.title,
